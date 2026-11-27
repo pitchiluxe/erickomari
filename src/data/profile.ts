@@ -495,6 +495,20 @@ export const CREATOR_PROJECTS: CreatorProject[] = [
     stats: 'Host-Approved Sessions'
   },
   {
+    id: 'proj-pitch-notes',
+    title: 'Pitch Notes',
+    tagline: 'Desktop Note-Taking App',
+    description: 'A desktop app for jotting down ideas, reminders, and everyday notes.',
+    category: 'Productivity & Tools',
+    liveUrl: 'https://pitchnotes-eo.vercel.app/',
+    githubUrl: 'https://github.com/pitchiluxe/Pitch-Notes',
+    tags: ['Windows App', 'Note-Taking', 'Productivity'],
+    featured: true,
+    badge: 'DESKTOP PRODUCTIVITY APP',
+    stars: 0,
+    stats: 'Desktop Note-Taking'
+  },
+  {
     id: 'proj-stickynotes',
     title: 'StickyNotes',
     tagline: 'Colorful Sticky Notes for Windows',
