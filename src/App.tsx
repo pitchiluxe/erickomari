@@ -11,7 +11,8 @@ import {
   Rocket,
   Globe,
   ArrowUpRight,
-  Filter
+  Filter,
+  Search
 } from 'lucide-react';
 import { CREATOR_PROFILE, CREATOR_PROJECTS } from './data/profile';
 
@@ -32,13 +33,26 @@ const CATEGORIES = [
 
 export default function App() {
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
+  const [query, setQuery] = useState('');
   const [avatarOk, setAvatarOk] = useState<boolean>(true);
 
   const filteredProjects = useMemo(() => {
-    return selectedCategory === 'All'
-      ? CREATOR_PROJECTS
-      : CREATOR_PROJECTS.filter(p => p.category === selectedCategory);
-  }, [selectedCategory]);
+    const terms = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+
+    return CREATOR_PROJECTS.filter(project => {
+      if (selectedCategory !== 'All' && project.category !== selectedCategory) return false;
+
+      const searchableText = [
+        project.title,
+        project.tagline,
+        project.description,
+        project.category,
+        ...project.tags
+      ].join(' ').toLowerCase();
+
+      return terms.every(term => searchableText.includes(term));
+    });
+  }, [query, selectedCategory]);
 
   return (
     <div className="bg-grid min-h-screen">
@@ -209,6 +223,33 @@ export default function App() {
               </p>
             </div>
 
+            <div className="flex flex-wrap items-center gap-2">
+              <label htmlFor="project-search" className="relative block w-full sm:max-w-md">
+                <span className="sr-only">Search projects</span>
+                <Search aria-hidden="true" className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+                <input
+                  id="project-search"
+                  type="search"
+                  value={query}
+                  onChange={event => setQuery(event.target.value)}
+                  placeholder="Search projects by name, tech, or keyword"
+                  className="w-full rounded-xl border border-slate-700 bg-slate-900 py-2.5 pl-10 pr-3 text-sm text-slate-100 placeholder:text-slate-400 focus:border-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-500/30"
+                />
+              </label>
+              {query && (
+                <button
+                  type="button"
+                  onClick={() => setQuery('')}
+                  className="rounded-xl px-3 py-2 text-sm text-slate-300 hover:bg-slate-800 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400"
+                >
+                  Clear search
+                </button>
+              )}
+              <p role="status" className="text-sm text-slate-400">
+                {filteredProjects.length} {filteredProjects.length === 1 ? 'project' : 'projects'}
+              </p>
+            </div>
+
             {/* Category Filter Chips — horizontal scroll on mobile, wrapping on sm+ */}
             <div className="overflow-x-auto [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [-moz-appearance:none] [&>*]:[-moz-appearance:none]">
               <div className="flex items-center gap-1.5 w-max sm:w-auto sm:flex-wrap min-w-full sm:min-w-0">
@@ -216,6 +257,7 @@ export default function App() {
                 {CATEGORIES.map(cat => (
                   <button
                     key={cat}
+                    aria-pressed={selectedCategory === cat}
                     onClick={() => setSelectedCategory(cat)}
                     className={`px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl text-[10px] sm:text-xs font-semibold transition-all shrink-0 ${
                       selectedCategory === cat
@@ -229,6 +271,12 @@ export default function App() {
               </div>
             </div>
           </div>
+
+          {filteredProjects.length === 0 && (
+            <p className="rounded-xl border border-slate-800 bg-slate-900/60 p-4 text-sm text-slate-300">
+              No projects match your search. Try another keyword or select All categories.
+            </p>
+          )}
 
           {/* Projects Cards Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

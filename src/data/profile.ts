@@ -495,6 +495,20 @@ export const CREATOR_PROJECTS: CreatorProject[] = [
     stats: 'Host-Approved Sessions'
   },
   {
+    id: 'proj-stickynotes',
+    title: 'StickyNotes',
+    tagline: 'Colorful Sticky Notes for Windows',
+    description: 'A free, open-source Windows 10 and 11 desktop app for reminders, checklists, and quick ideas. Pick from 16 note colors, drag and resize floating notes, and collapse them to free up space. StickyNotes saves your session automatically and requires no activation key.',
+    category: 'Productivity & Tools',
+    liveUrl: 'https://stickynotes-eo.vercel.app/',
+    githubUrl: 'https://github.com/pitchiluxe/StickyNotes',
+    tags: ['Windows App', 'Python', 'Tkinter', 'Open Source', 'Vercel Live'],
+    featured: true,
+    badge: 'DESKTOP PRODUCTIVITY APP',
+    stars: 0,
+    stats: 'Free Windows Installer'
+  },
+  {
     id: 'proj-screen-pen',
     title: 'Screen Pen',
     tagline: 'Draw, Highlight, Capture & Record Over Your Real Windows Desktop',
