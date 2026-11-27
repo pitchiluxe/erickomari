@@ -327,6 +327,20 @@ export const CREATOR_PROJECTS: CreatorProject[] = [
     stats: 'Zero to Hero Training'
   },
   {
+    id: 'proj-cybersecurity-bootcamp',
+    title: 'Cybersecurity Bootcamp',
+    tagline: 'Interactive Cybersecurity Training',
+    description: 'A cybersecurity bootcamp covering networking, threat mitigation, identity and access management, Microsoft Defender, and security compliance.',
+    category: 'Cybersecurity & Labs',
+    liveUrl: 'https://cybersecuritybootcamp.vercel.app/#welcome',
+    githubUrl: 'https://github.com/pitchiluxe/CybersecurityBootcamp',
+    tags: ['Cybersecurity', 'Microsoft Entra ID', 'Microsoft Defender', 'Compliance'],
+    featured: true,
+    badge: 'CYBERSECURITY BOOTCAMP',
+    stars: 0,
+    stats: 'Cybersecurity Training'
+  },
+  {
     id: 'proj-techbench',
     title: 'Cybersecurity Academy & IT Training Lab',
     tagline: 'Train Like a Real Tier-1 Technician with Interactive Workbench Labs',
@@ -549,5 +563,18 @@ export const CREATOR_PROJECTS: CreatorProject[] = [
     badge: 'SOC MONITOR',
     stars: 0,
     stats: 'Real Windows Telemetry'
+  },
+  {
+    id: 'proj-smoothflight',
+    title: 'SmoothFlight',
+    tagline: 'Smoother Flights in X-Plane 12 and MSFS 2020 / 2024',
+    description: 'Free in-sim dashboards for X-Plane 12 and Microsoft Flight Simulator 2020/2024 on Windows 10/11: a live performance dashboard (FPS, frame time, GPU, CPU and memory, with advice), a smart scenery launcher with region profiles, and a memory guard that helps stop out-of-memory crashes. Includes graphics profiles, five-step controls for trees, clouds and lighting, ReShade and weather presets, ATC radio tuning, an automatic pilot log with optional AI remarks, an AI instructor with airport charts, and SimBrief flight plans for MSFS.',
+    category: 'Productivity & Tools',
+    liveUrl: 'https://smoothflights.vercel.app/',
+    tags: ['X-Plane 12', 'MSFS 2020 / 2024', 'Performance Dashboard', 'Memory Guard', 'AI Instructor', 'Vercel Live'],
+    featured: true,
+    badge: 'FLIGHT SIM TOOLKIT',
+    stars: 0,
+    stats: 'One Design, Both Simulators'
   }
 ];
