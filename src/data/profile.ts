@@ -51,6 +51,20 @@ export const CREATOR_PROFILE = {
 
 export const CREATOR_PROJECTS: CreatorProject[] = [
   {
+    id: 'proj-cybersecurity-bootcamp',
+    title: 'Cybersecurity Bootcamp',
+    tagline: 'Interactive Cybersecurity Training',
+    description: 'A cybersecurity bootcamp covering networking, threat mitigation, identity and access management, Microsoft Defender, and security compliance.',
+    category: 'Cybersecurity & Labs',
+    liveUrl: 'https://cybersecuritybootcamp.vercel.app/#welcome',
+    githubUrl: 'https://github.com/pitchiluxe/CybersecurityBootcamp',
+    tags: ['Cybersecurity', 'Microsoft Entra ID', 'Microsoft Defender', 'Compliance'],
+    featured: true,
+    badge: 'CYBERSECURITY BOOTCAMP',
+    stars: 0,
+    stats: 'Cybersecurity Training'
+  },
+  {
     id: 'proj-iam-lab-zero-to-hero',
     title: 'IAM Lab From Zero To Hero',
     tagline: 'Five IAM Portfolio Projects on a Real Active Directory, Synced to Your Own Entra ID and Okta',
@@ -325,20 +339,6 @@ export const CREATOR_PROJECTS: CreatorProject[] = [
     badge: 'CCNA CERT LAB',
     stars: 0,
     stats: 'Zero to Hero Training'
-  },
-  {
-    id: 'proj-cybersecurity-bootcamp',
-    title: 'Cybersecurity Bootcamp',
-    tagline: 'Interactive Cybersecurity Training',
-    description: 'A cybersecurity bootcamp covering networking, threat mitigation, identity and access management, Microsoft Defender, and security compliance.',
-    category: 'Cybersecurity & Labs',
-    liveUrl: 'https://cybersecuritybootcamp.vercel.app/#welcome',
-    githubUrl: 'https://github.com/pitchiluxe/CybersecurityBootcamp',
-    tags: ['Cybersecurity', 'Microsoft Entra ID', 'Microsoft Defender', 'Compliance'],
-    featured: true,
-    badge: 'CYBERSECURITY BOOTCAMP',
-    stars: 0,
-    stats: 'Cybersecurity Training'
   },
   {
     id: 'proj-techbench',
