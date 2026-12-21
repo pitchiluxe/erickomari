@@ -51,6 +51,20 @@ export const CREATOR_PROFILE = {
 
 export const CREATOR_PROJECTS: CreatorProject[] = [
   {
+    id: 'proj-techcorp-iam-range',
+    title: 'TechCorp IAM Range',
+    tagline: 'A day at the IAM service desk',
+    description: 'Practice identity and access management in a simulated Windows workplace with 500 fictional employees. Investigate tickets, verify employee records in PeopleHub, manage Active Directory access and get feedback from IAM Coach across 15 guided labs.',
+    category: 'Cybersecurity & Labs',
+    liveUrl: 'https://techcorp-iam-range.vercel.app/',
+    githubUrl: 'https://github.com/pitchiluxe/techcorp-iam-range',
+    tags: ['Active Directory', 'Microsoft Entra ID', 'IAM', 'Ollama'],
+    featured: true,
+    badge: 'IAM TRAINING',
+    stars: 0,
+    stats: '15 labs · 500 employees'
+  },
+  {
     id: 'proj-cybersecurity-bootcamp',
     title: 'Cybersecurity Bootcamp',
     tagline: 'Interactive Cybersecurity Training',
