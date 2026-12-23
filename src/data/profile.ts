@@ -51,6 +51,20 @@ export const CREATOR_PROFILE = {
 
 export const CREATOR_PROJECTS: CreatorProject[] = [
   {
+    id: 'proj-be-iam-lab',
+    title: 'Be_IAM Lab',
+    tagline: 'Run a company\'s identity systems on your own PC',
+    description: 'A hands-on identity and access management range that builds a nine-machine Windows network in VMware for a fictional company, Meridian Global. Set up its Active Directory, connect it to Entra ID, Okta and AWS, then fix what breaks across 30 guided modules and 34 tickets. Includes a browser portal and an SC-300 study course. Access is by request.',
+    category: 'Cybersecurity & Labs',
+    liveUrl: 'https://be-iam-lab.vercel.app/',
+    githubUrl: 'https://github.com/pitchiluxe/be-iam-lab',
+    tags: ['Active Directory', 'Microsoft Entra ID', 'Okta', 'AWS IAM', 'VMware', 'SC-300'],
+    featured: true,
+    badge: 'IAM RANGE',
+    stars: 0,
+    stats: '9 machines · 30 modules · 34 tickets'
+  },
+  {
     id: 'proj-techcorp-iam-range',
     title: 'TechCorp IAM Range',
     tagline: 'A day at the IAM service desk',
