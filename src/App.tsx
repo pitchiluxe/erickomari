@@ -3,7 +3,6 @@ import {
   ExternalLink,
   Github,
   Linkedin,
-  Twitter,
   Sparkles,
   Layers,
   Terminal,
@@ -21,6 +20,9 @@ import { CREATOR_PROFILE, CREATOR_PROJECTS } from './data/profile';
 const AVATAR_SRC = '/avatar.jpg';
 
 const SITE_URL = 'https://erickomari.vercel.app';
+
+// The main button launches the newest project: the first one in profile.ts with a live link.
+const LATEST_PROJECT = CREATOR_PROJECTS.find(project => project.liveUrl)!;
 
 const CATEGORIES = [
   'All',
@@ -127,13 +129,13 @@ export default function App() {
                   </a>
 
                   <a
-                    href="https://ccna-certification.vercel.app/"
+                    href={LATEST_PROJECT.liveUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="px-3 sm:px-4 py-2 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white text-[11px] sm:text-xs font-semibold rounded-xl flex items-center justify-center gap-2 transition-all shadow-md shadow-blue-500/20 hover:scale-105 whitespace-nowrap"
                   >
                     <Rocket className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
-                    <span>Launch CCNA Academy</span>
+                    <span>Launch {LATEST_PROJECT.title}</span>
                     <ArrowUpRight className="w-3 h-3 sm:w-3.5 sm:h-3.5 opacity-70" />
                   </a>
                 </div>
@@ -158,16 +160,6 @@ export default function App() {
                     title="LinkedIn Profile"
                   >
                     <Linkedin className="w-4 h-4" />
-                  </a>
-
-                  <a
-                    href={CREATOR_PROFILE.twitter}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="p-2 bg-slate-800/80 hover:bg-slate-800 text-slate-300 hover:text-white rounded-xl border border-slate-700 transition-colors"
-                    title="X (Twitter) Profile"
-                  >
-                    <Twitter className="w-4 h-4" />
                   </a>
                 </div>
               </div>

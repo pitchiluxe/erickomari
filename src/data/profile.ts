@@ -28,7 +28,6 @@ export const CREATOR_PROFILE = {
   website: 'https://www.technobiztrader.net/',
   github: 'https://github.com/pitchiluxe',
   linkedin: 'https://www.linkedin.com/in/erickomari/',
-  twitter: 'https://x.com/eomari',
   experienceYears: '7+ Years',
   totalProjects: 30,
   coreSkills: [
@@ -49,6 +48,7 @@ export const CREATOR_PROFILE = {
   }
 };
 
+// Add new projects at the top: the first one is also the main "Launch" button at the top of the page.
 export const CREATOR_PROJECTS: CreatorProject[] = [
   {
     id: 'proj-be-iam-lab',
