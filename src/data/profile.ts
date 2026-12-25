@@ -22,7 +22,7 @@ export const CREATOR_PROFILE = {
   handle: 'pitchiluxe',
   title: 'Full-Stack Software Architect & AI Systems Engineer',
   roleTag: 'CREATOR & INSTRUCTOR',
-  bio: 'Building intelligent software ecosystems, AI agents, cybersecurity training labs, and developer-first web applications. Creator of CCNA Academy, AIHub, Phishforge, Technobiztrader, and CodeCraftr.',
+  bio: 'Building intelligent software ecosystems, AI agents, cybersecurity training labs, and developer-first web applications. Creator of CCNA Academy, AIHub, Phishforge, Technobiztrader, CodeCraftr, and the FlightDeck cockpit trainer.',
   location: 'United States',
   email: 'erickomari243@gmail.com',
   website: 'https://www.technobiztrader.net/',
@@ -632,5 +632,18 @@ export const CREATOR_PROJECTS: CreatorProject[] = [
     badge: 'FLIGHT SIM TOOLKIT',
     stars: 0,
     stats: 'One Design, Both Simulators'
+  },
+  {
+    id: 'proj-flightdeck',
+    title: 'FlightDeck',
+    tagline: 'Learn the 737 MAX 8 and A320neo cockpits in your browser',
+    description: 'A 3D cockpit and FMC/MCDU trainer for the Boeing 737 MAX 8 and Airbus A320neo. Follow a guided checklist from cold and dark to landing, program the flight computer with FAA routes, talk to simulated ATC, and look around the aircraft at Los Angeles and Las Vegas. For learning only, not for real-world flight training credit.',
+    category: 'Education & Labs',
+    liveUrl: 'https://flightdeck-beta-weld.vercel.app/',
+    tags: ['737 MAX 8', 'A320neo', 'FMC / MCDU', '3D Cockpit', 'Three.js', 'Vercel Live'],
+    featured: true,
+    badge: '3D COCKPIT TRAINER',
+    stars: 0,
+    stats: '2 aircraft · Guided checklists'
   }
 ];
